@@ -1,0 +1,20 @@
+{
+  "name": "chatbot-js-lib",
+  "version": "0.1.0",
+  "description": "A small configurable chatbot library for JavaScript and browser demos",
+  "main": "dist/chatbot.cjs.js",
+  "module": "dist/chatbot.esm.js",
+  "unpkg": "dist/chatbot.umd.js",
+  "scripts": {
+    "build": "rollup -c",
+    "prepare": "npm run build"
+  },
+  "keywords": ["chatbot", "library", "api"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "rollup": "^3.30.0",
+    "@rollup/plugin-node-resolve": "^15.0.1",
+    "@rollup/plugin-commonjs": "^24.0.0"
+  }
+}

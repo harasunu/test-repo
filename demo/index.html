@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Chatbot Demo</title>
+    <style>
+      body { font-family: Arial, sans-serif; padding: 12px; }
+      #messages { border:1px solid #ddd; padding:10px; height:300px; overflow:auto; }
+      .msg { margin: 6px 0 }
+      .user { color: #0b5; }
+      .bot { color: #06b; }
+    </style>
+  </head>
+  <body>
+    <h3>Chatbot Demo</h3>
+    <div id="messages"></div>
+    <div>
+      <input id="input" placeholder="Type a message" style="width:70%" />
+      <button id="send">Send</button>
+    </div>
+
+    <script src="../dist/chatbot.umd.js"></script>
+    <script src="demo.js" type="module"></script>
+  </body>
+</html>
