@@ -7,7 +7,9 @@
   "unpkg": "dist/chatbot.umd.js",
   "scripts": {
     "build": "rollup -c",
-    "prepare": "npm run build"
+    "prepare": "npm run build",
+    "serve": "cross-env-shell \"PORT=5173 serve . -l $PORT\"",
+    "start": "npm run serve"
   },
   "keywords": ["chatbot", "library", "api"],
   "author": "",
@@ -15,6 +17,8 @@
   "devDependencies": {
     "rollup": "^3.30.0",
     "@rollup/plugin-node-resolve": "^15.0.1",
-    "@rollup/plugin-commonjs": "^24.0.0"
+    "@rollup/plugin-commonjs": "^24.0.0",
+    "serve": "^14.2.0",
+    "cross-env": "^7.0.3"
   }
 }

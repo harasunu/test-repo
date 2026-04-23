@@ -1,4 +1,5 @@
-import { Chatbot } from '../src/index.js';
+// Use global UMD export (ChatbotLib) provided by chatbot.umd.js
+const Chatbot = window.ChatbotLib && (window.ChatbotLib.Chatbot || window.ChatbotLib.default);
 
 // Configure the chatbot - replace with your real API URL and key
 const bot = new Chatbot({
